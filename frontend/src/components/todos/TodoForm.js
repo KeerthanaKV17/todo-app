@@ -3,7 +3,7 @@ import { useCreateTodo, useUpdateTodo } from '../../hooks/useTodos';
 import { PRIORITIES, CATEGORIES, PRIORITY_CONFIG, CATEGORY_ICONS } from '../../utils/helpers';
 import { format } from 'date-fns';
 
-const COLOR_OPTS = ['#6366f1','#ef4444','#f59e0b','#10b981','#3b82f6','#8b5cf6','#f97316','#ec4899', null];
+const COLOR_OPTS = ['#6366f1', '#ef4444', '#f59e0b', '#10b981', '#3b82f6', '#8b5cf6', '#f97316', '#ec4899', null];
 
 export default function TodoForm({ todo, onClose }) {
   const isEdit = !!todo?.id;
@@ -128,8 +128,9 @@ export default function TodoForm({ todo, onClose }) {
             <div>
               <label className="form-label">Category</label>
               <select className="select" style={{ width: '100%' }} value={form.category} onChange={e => set('category', e.target.value)}>
+
                 {CATEGORIES.map(c => (
-                  <option key={c} value={c}>{CATEGORY_ICONS[c]} {c}</option>
+                  <option key={c} value={c}>{c.charAt(0).toUpperCase() + c.slice(1)}</option>
                 ))}
               </select>
             </div>

@@ -72,7 +72,7 @@ export default function TodoList({ onEdit }) {
 
       <DragOverlay>
         {activeItem && (
-          <TodoItem todo={activeItem} onEdit={() => {}} />
+          <TodoItem todo={activeItem} onEdit={() => { }} />
         )}
       </DragOverlay>
     </DndContext>

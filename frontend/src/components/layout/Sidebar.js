@@ -24,8 +24,15 @@ export default function Sidebar() {
     <aside className="sidebar">
       {/* Logo */}
       <div style={{ padding: '.5rem .75rem 1.25rem', borderBottom: '1px solid var(--border)', marginBottom: '.5rem' }}>
-        <h1 style={{ fontSize: '1.1rem', fontWeight: 700, letterSpacing: '-.03em' }}>
+        {/* <h1 style={{ fontSize: '1.1rem', fontWeight: 700, letterSpacing: '-.03em' }}>
           ✓ todo
+        </h1>
+        <p style={{ fontSize: '.72rem', color: 'var(--text-tertiary)', marginTop: '.1rem' }}>
+          {todos.filter(t => !t.completed).length} tasks remaining
+        </p> */}
+
+        <h1 style={{ fontSize: '1.1rem', fontWeight: 700, letterSpacing: '-.03em' }}>
+          My Companion
         </h1>
         <p style={{ fontSize: '.72rem', color: 'var(--text-tertiary)', marginTop: '.1rem' }}>
           {todos.filter(t => !t.completed).length} tasks remaining
@@ -95,7 +102,8 @@ export default function Sidebar() {
           onClick={() => navCat(cat)}
         >
           <span>{CATEGORY_ICONS[cat]}</span>
-          <span style={{ flex: 1, textTransform: 'capitalize' }}>{cat}</span>
+          {/* <span style={{ flex: 1, textTransform: 'capitalize' }}>{cat}</span> */}
+          <span style={{ flex: 1, textTransform: 'capitalize', textAlign: 'left' }}>{cat}</span>
           <span style={{ fontSize: '.72rem', color: 'var(--text-tertiary)' }}>{categoryCounts[cat] || 0}</span>
         </button>
       ))}
